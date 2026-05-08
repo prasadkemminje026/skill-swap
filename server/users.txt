@@ -1,0 +1,7 @@
+--- ALL USERS ---
+EMAIL: rithesh@example.com, NAME: rithesh, ROLE: user
+EMAIL: jeevithn8@gmail.com, NAME: jeevith n, ROLE: user
+EMAIL: prasadkemminje026@gmail.com, NAME: prasad, ROLE: user
+EMAIL: admin@skillswap.com, NAME: System Admin, ROLE: admin
+EMAIL: rithesh1@example.com, NAME: Rithesh PR, ROLE: user
+--- END ---
